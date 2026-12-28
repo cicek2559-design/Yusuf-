@@ -1,0 +1,6 @@
+{
+  "name": "Kur'an Anlam",
+  "description": "Kelime kelime renkli Kur'an anlamı, kök takibi ve senkronize sesli tilavet platformu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
